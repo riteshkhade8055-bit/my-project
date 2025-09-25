@@ -1,0 +1,72 @@
+﻿Activity No.1
+Name:Ritesh Khade
+Course:Computer Engineering
+Batch:B
+PRN No:B25CE1096
+Topic:Simulation Of Electric Switch
+
+
+Project Name:Fan Regulator–Speed Control Switches
+
+
+Research:Fan regulator speed control switches regulate fan speed by controlling voltage to the motor, with historical models using resistive elements that dissipate energy as heat, and modern designs employing energy-saving technologies like capacitors for step-by-step control or TRIACs and DIACs for continuous, more efficient speed variation. Electronic regulators offer improved efficiency and smaller sizes, while some advanced designs integrate microcontrollers for smart, remote, or even self-adjusting control. 
+More information available in: gemini.google.com
+
+
+Analyse: A fan regulator controls a fan's speed by adjusting the voltage or current supplied to its motor, typically via a rotating knob on a switchboard. Common types include resistive regulators (box-type, inefficient at low speeds), capacitive/electronic regulators (energy-efficient, use capacitors), inductive regulators (use transformer windings), and modern phase angle-controlled/dimmer-type regulators (use semiconductors for efficiency). Newer smart regulators integrate with IoT and AI for automated, energy-efficient control. 
+
+
+Algorithm:A fan regulator's algorithm controls speed by varying the voltage or frequency supplied to the motor. Modern electronic regulators use a TRIAC and DIAC to achieve phase control, where the TRIAC "chops" off parts of the AC waveform, controlling the average voltage and thus the fan's speed. Older methods involved variable resistors, but these are less efficient due to power wastage.
+
+
+Problem Solutions:Common fan regulator issues include the fan not turning on, running at only one speed, inconsistent speed control, or making buzzing sounds, all of which can be resolved by first turning off the power supply and then checking for and fixing loose or burnt wires, a faulty capacitor or potentiometer, or physical damage to the regulator itself. If the regulator appears damaged or the wiring is intact, the regulator should be replaced. 
+
+
+Build C Program:
+#include <stdio.h>
+
+
+void setFanSpeed(int speed) {
+    switch (speed) {
+        case 1:
+            printf("Fan Speed: Low\n");
+            break;
+        case 2:
+            printf("Fan Speed: Medium\n");
+            break;
+        case 3:
+            printf("Fan Speed: High\n");
+            break;
+        case 4:
+            printf("Fan Speed: Off\n");
+            break;
+        default:
+            printf("Invalid Speed! Please choose a valid option (1-4).\n");
+            break;
+    }
+}
+
+
+int main() {
+    int speed;
+    
+    printf("Enter Fan Speed (1 - Low, 2 - Medium, 3 - High, 4 - Off): ");
+    scanf("%d", &speed);
+    
+    // Call the function to set the fan speed
+    setFanSpeed(speed);
+
+
+    return 0;
+}
+
+
+Testing:
+Enter Fan Speed (1 - Low, 2 - Medium, 3 - High, 4 - Off): 
+If  enter 1 then fan speed is Low.
+If  enter 2 then fan speed is Medium.
+If enter 3 then fan speed is High.
+If you enter 4 then the fan is Off.
+
+
+Implementation:
